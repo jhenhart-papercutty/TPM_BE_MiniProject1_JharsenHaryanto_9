@@ -1,0 +1,11 @@
+# Dependencies (for Week 2 maybe)
+node_modules/
+
+# Environment variables
+.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

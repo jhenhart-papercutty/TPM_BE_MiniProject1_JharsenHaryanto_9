@@ -1,0 +1,59 @@
+body {
+  background-color: #f4f6f9;
+  color: #212529;
+}
+
+.console-screen {
+  background-color: #161b22;
+  color: #e6edf3;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9rem;
+  min-height: 170px;
+  max-height: 230px;
+  overflow-y: auto;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  border: 1px solid #30363d;
+}
+
+.console-line {
+  margin-bottom: 0.35rem;
+  line-height: 1.45;
+}
+
+.console-line.system {
+  color: #8b949e;
+}
+
+.console-line.attack {
+  color: #ffa657;
+}
+
+.console-line.victory {
+  color: #3fb950;
+  font-weight: 600;
+}
+
+.fighter-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.fighter-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.25rem 0.6rem rgba(0, 0, 0, 0.08);
+}
+
+.element-fire {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.element-water {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.element-earth {
+  background-color: #198754;
+  color: #ffffff;
+}
