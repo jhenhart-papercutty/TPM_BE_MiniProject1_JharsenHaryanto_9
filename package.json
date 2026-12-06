@@ -1,0 +1,13 @@
+{
+  "name": "tpm_be_miniproject1_jharsenharyanto_9",
+  "version": "0.1.1",
+  "description": "Mini RPG Battleground",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "jharsen",
+  "license": "ISC"
+}
